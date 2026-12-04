@@ -67,25 +67,25 @@ const seminda = {
 
 <div align="center">
 
-**Languages**<br/><br/>
+<h3 align="center">𝗟𝗔𝗡𝗚𝗨𝗔𝗚𝗘𝗦</h3><br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark" alt="Languages"/>
 
 <br/><br/>
 
-**Frontend · Mobile · Backend · Databases**<br/><br/>
+<h3 align="center">𝗙𝗥𝗢𝗡𝗧𝗘𝗡𝗗 · 𝗠𝗢𝗕𝗜𝗟𝗘 · 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 · 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘𝗦</h3><br/>
 <img src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs,firebase,mongodb,mysql&theme=dark" alt="Frameworks"/><br/><br/>
 <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
 
 <br/><br/>
 
-**Design & Creative**<br/><br/>
+<h3 align="center">𝗗𝗘𝗦𝗜𝗚𝗡 & 𝗖𝗥𝗘𝗔𝗧𝗜𝗩𝗘</h3><br/>
 <img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/><br/><br/>
 <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
 
 <br/><br/>
 
-**Tools**<br/><br/>
+<h3 align="center">𝗧𝗢𝗢𝗟𝗦</h3><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Tools"/>
 
 </div>
