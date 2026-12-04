@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1d4ed8&height=220&section=header&text=Hi,%20I'm%20Seminda%20Fernando&fontSize=40&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Full-Stack%20Developer%20%20•%20%20Software%20Engineer%20%20•%20%20Mobile%20App%20Developer&descSize=16&descAlignY=58&descColor=cbd5e1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1d4ed8&height=230&section=header&text=Seminda%20Fernando&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%20%E2%80%A2%20%20Mobile%20App%20Developer%20%20%E2%80%A2%20%20UI%2FUX%20Enthusiast&descSize=16&descAlignY=58&descColor=cbd5e1"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=520&lines=Turning+ideas+into+modern+digital+experiences.;Full-Stack+%7C+Mobile+%7C+UI%2FUX;Learning+AI+%26+Machine+Learning" alt="Typing SVG"/>
@@ -8,18 +8,17 @@
 
 <br/><br/>
 
-<a href="https://github.com/SemindaFernando">
-<img src="https://komarev.com/ghpvc/?username=SemindaFernando&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile Views"/>
-</a>
-<a href="https://github.com/SemindaFernando?tab=followers">
-<img src="https://img.shields.io/github/followers/SemindaFernando?style=for-the-badge&logo=github&color=1d4ed8" alt="Followers"/>
-</a>
+<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/seminda_fernando_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/SemindaFernando"><img src="https://komarev.com/ghpvc/?username=SemindaFernando&label=Views&color=1d4ed8&style=flat-square" alt="Profile Views"/></a>
+<a href="https://github.com/SemindaFernando?tab=followers"><img src="https://img.shields.io/github/followers/SemindaFernando?style=flat-square&logo=github&color=1d4ed8" alt="Followers"/></a>
 
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
+## ✦ About Me
 
 <table align="center">
 <tr>
@@ -27,65 +26,54 @@
 
 🎓 **Software Engineering Undergraduate**
 
-- 💻 Full-Stack Web & Mobile Application Development
-- 📱 React Native (Expo Go) & Flutter
-- ⚛️ React & Modern JavaScript
-- 🎨 UI/UX Design & Prototyping
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 🔧 Building real-world projects and practical solutions
-- 📚 Continuously learning and exploring new technologies
-- 🚀 Passionate about creating, learning, and improving.
+- 💻 Full-stack web & mobile app development
+- 📱 React Native (Expo) & Flutter
+- ⚛️ React & modern JavaScript
+- 🎨 UI/UX design & prototyping
+- 🤖 Exploring AI & Machine Learning
+- 🚀 Building real-world projects and learning something new every day
 
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="assets/my%20git.gif" width="350" alt="Seminda Fernando"/>
+<img src="assets/my%20git.gif" width="320" alt="Seminda Fernando"/>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 🛠️ Technologies & Tools
+## ✦ Tech Stack
 
 <div align="center">
 
-### 💻 Programming & Development
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark" alt="Languages"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,py,dart&theme=dark" alt="Programming"/>
+<br/><br/>
 
-### 📱 Mobile & Backend
+**Frontend, Mobile & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs,firebase,mongodb,mysql&theme=dark" alt="Frameworks and Databases"/><br/>
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,express,nestjs,mongodb,mysql&theme=dark" alt="Mobile and Backend"/>
+<br/><br/>
 
-<br/>
+**Design**<br/>
+<img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/><br/>
+<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Expo%20Go-000020?style=for-the-badge&logo=expo&logoColor=white"/>
+<br/><br/>
 
-### 🎨 Design & Creative
-
-<img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/UI%2FUX-1d4ed8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white"/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
-<img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white"/>
-
-### 🔧 Tools
-
+**Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Tools"/>
 
 </div>
 
----
+<br/>
 
-## 📊 GitHub Statistics
+## ✦ GitHub Stats
 
 <div align="center">
 
@@ -98,60 +86,33 @@
 
 </div>
 
----
+<br/>
 
-## 🌱 Currently Learning
+## ✦ Currently Learning
 
 <div align="center">
 
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-1d4ed8?style=for-the-badge&logo=openai&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Web](https://img.shields.io/badge/Modern%20Web%20Development-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-1d4ed8?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-0f172a?style=flat-square&logo=python&logoColor=60a5fa"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Modern%20Web-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+
+<br/><br/>
+
+💡 **Idea** &nbsp;→&nbsp; 🎨 **Design** &nbsp;→&nbsp; 💻 **Develop** &nbsp;→&nbsp; 🚀 **Ship**
+
+</div>
 
 <br/>
 
-<table align="center">
-<tr>
-<td align="center">💡<br/><b>Ideas</b></td>
-<td>→</td>
-<td align="center">🎨<br/><b>Design</b></td>
-<td>→</td>
-<td align="center">💻<br/><b>Development</b></td>
-<td>→</td>
-<td align="center">🚀<br/><b>Experience</b></td>
-</tr>
-</table>
-
-</div>
-
----
-
-## 🤝 Connect With Me
+## ✦ Let's Connect
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/semindafernando">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/seminda_fernando_">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="mailto:semindadewruwan2003@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 📫 Let's Build Something Together
 
 Have an idea, project, or collaboration in mind?
 
 <a href="mailto:semindadewruwan2003@gmail.com">
-<img src="https://img.shields.io/badge/Let's%20Connect-1d4ed8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Let's%20Build%20Something%20Together-1d4ed8?style=for-the-badge"/>
 </a>
 
 <br/><br/>
