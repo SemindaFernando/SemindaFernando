@@ -1,30 +1,33 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,100:2563eb&height=280&section=header&text=Seminda%20Fernando&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%C2%B7%20Mobile%20Engineer%20%C2%B7%20UI%2FUX%20Designer&descSize=18&descAlignY=60&descColor=93c5fd"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a33,50:1d4ed8,100:38bdf8&height=280&section=header&text=Seminda%20Fernando&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20Mobile%20Engineer%20%C2%B7%20UI%2FUX%20Designer&descSize=18&descAlignY=60&descColor=e0f2fe" alt="Seminda Fernando"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=%3E+Turning+ideas+into+modern+digital+experiences.;%3E+Full-Stack+%7C+Mobile+%7C+UI%2FUX;%3E+Learning+AI+%26+Machine+Learning;%3E+Let's+build+something+great+together." alt="Typing SVG"/>
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=%3E+Turning+ideas+into+modern+digital+experiences.;%3E+Full-Stack+%7C+Mobile+%7C+UI%2FUX;%3E+Learning+AI+%26+Machine+Learning;%3E+Let's+build+something+great+together." alt="Typing SVG"/></a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/seminda_fernando_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/LinkedIn-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/seminda_fernando_"><img src="https://img.shields.io/badge/Instagram-2563eb?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Email-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=SemindaFernando&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile Views"/>
-<a href="https://github.com/SemindaFernando?tab=followers"><img src="https://img.shields.io/github/followers/SemindaFernando?style=flat-square&logo=github&color=2563eb" alt="Followers"/></a>
-<img src="https://img.shields.io/github/stars/SemindaFernando?style=flat-square&logo=github&color=2563eb" alt="Stars"/>
+<a href="https://github.com/SemindaFernando?tab=followers"><img src="https://img.shields.io/github/followers/SemindaFernando?style=flat-square&logo=github&color=1d4ed8" alt="Followers"/></a>
+<img src="https://img.shields.io/github/stars/SemindaFernando?style=flat-square&logo=github&color=0284c7" alt="Stars"/>
+
+<br/><br/>
+
+<a href="#-who-am-i"><b>About</b></a> &nbsp;•&nbsp;
+<a href="#%EF%B8%8F-tech-arsenal"><b>Tech</b></a> &nbsp;•&nbsp;
+<a href="#-github-analytics"><b>Analytics</b></a> &nbsp;•&nbsp;
+<a href="#-lets-build-something-together"><b>Contact</b></a>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:2563eb,100:020617&height=2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1a33,50:38bdf8,100:0b1a33&height=3" alt=""/>
 
-<br/>
-
-## ⚡ Who Am I
+## 💙 Who Am I
 
 <table align="center">
 <tr>
@@ -59,59 +62,58 @@ const seminda = {
 };
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:2563eb,100:020617&height=2"/>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1a33,50:38bdf8,100:0b1a33&height=3" alt=""/>
 
 ## 🛠️ Tech Arsenal
 
 <div align="center">
 
-<h3 align="center">𝗟𝗔𝗡𝗚𝗨𝗔𝗚𝗘𝗦</h3><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark" alt="Languages"/>
-
-<br/><br/>
-
-<h3 align="center">𝗙𝗥𝗢𝗡𝗧𝗘𝗡𝗗 · 𝗠𝗢𝗕𝗜𝗟𝗘 · 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 · 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘𝗦</h3><br/>
-<img src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs,firebase,mongodb,mysql&theme=dark" alt="Frameworks"/><br/><br/>
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
-
-<br/><br/>
-
-<h3 align="center">𝗗𝗘𝗦𝗜𝗚𝗡 & 𝗖𝗥𝗘𝗔𝗧𝗜𝗩𝗘</h3><br/>
-<img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/><br/><br/>
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
-
-<br/><br/>
-
-<h3 align="center">𝗧𝗢𝗢𝗟𝗦</h3><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Tools"/>
+<table>
+<tr>
+<td align="center"><b>💬 Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark" alt="Languages"/></td>
+</tr>
+<tr>
+<td align="center"><b>🧩 Web & Mobile</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs&theme=dark" alt="Frameworks"/><br/><img src="https://img.shields.io/badge/React%20Native-1d4ed8?style=flat-square&logo=react&logoColor=white" alt="React Native"/> <img src="https://img.shields.io/badge/Expo-0284c7?style=flat-square&logo=expo&logoColor=white" alt="Expo"/></td>
+</tr>
+<tr>
+<td align="center"><b>🗄️ Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql&theme=dark" alt="Databases"/></td>
+</tr>
+<tr>
+<td align="center"><b>🎨 Design</b></td>
+<td><img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/><br/><img src="https://img.shields.io/badge/Lightroom-2563eb?style=flat-square&logo=adobelightroom&logoColor=white" alt="Lightroom"/></td>
+</tr>
+<tr>
+<td align="center"><b>⚙️ Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Tools"/></td>
+</tr>
+</table>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:2563eb,100:020617&height=2"/>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1a33,50:38bdf8,100:0b1a33&height=3" alt=""/>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SemindaFernando&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=2563eb&text_color=cbd5e1&rank_icon=github"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SemindaFernando&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SemindaFernando&show_icons=true&hide_border=true&bg_color=1d4ed833&title_color=3b82f6&icon_color=3b82f6&text_color=60a5fa&ring_color=38bdf8&rank_icon=github" alt="GitHub Stats"/>
+&nbsp;&nbsp;&nbsp;
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SemindaFernando&layout=compact&hide_border=true&bg_color=1d4ed833&title_color=3b82f6&text_color=60a5fa" alt="Top Languages"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=SemindaFernando&theme=tokyonight&hide_border=true&background=0d1117&ring=2563eb&fire=60a5fa&currStreakLabel=60a5fa"/>
+<img height="180" src="https://streak-stats.demolab.com?user=SemindaFernando&hide_border=true&background=1d4ed833&ring=38bdf8&fire=3b82f6&currStreakLabel=3b82f6&currStreakNum=3b82f6&sideNums=3b82f6&sideLabels=60a5fa&dates=60a5fa" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=SemindaFernando&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7"/>
+<img src="https://github-trophies.vercel.app/?username=SemindaFernando&theme=algolia&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies"/>
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SemindaFernando&bg_color=0d1117&color=60a5fa&line=2563eb&point=ffffff&area=true&area_color=2563eb&hide_border=true"/>
+<img width="100%" src="https://readme-activity-graph.vercel.app/graph?username=SemindaFernando&bg_color=0d1117&color=7ee787&line=39d353&point=ffffff&area=true&area_color=26a641&hide_border=true" alt="Activity Graph"/>
 
 </div>
 
@@ -119,28 +121,26 @@ const seminda = {
 ⭐ FEATURED PROJECTS: when you're ready, remove this comment line,
 replace YOUR_REPO_1 / YOUR_REPO_2 with real repo names, and delete the comment closer.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:2563eb,100:020617&height=2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1a33,50:38bdf8,100:0b1a33&height=3" alt=""/>
 
 ## 🚀 Featured Projects
 
 <div align="center">
-<a href="https://github.com/SemindaFernando/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SemindaFernando&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=2563eb"/></a>
-<a href="https://github.com/SemindaFernando/YOUR_REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SemindaFernando&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=2563eb"/></a>
+<a href="https://github.com/SemindaFernando/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SemindaFernando&repo=YOUR_REPO_1&hide_border=true&bg_color=0b1a33&title_color=38bdf8&icon_color=3b82f6&text_color=dbeafe" alt="Project 1"/></a>
+<a href="https://github.com/SemindaFernando/YOUR_REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SemindaFernando&repo=YOUR_REPO_2&hide_border=true&bg_color=0b1a33&title_color=38bdf8&icon_color=3b82f6&text_color=dbeafe" alt="Project 2"/></a>
 </div>
 -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:2563eb,100:020617&height=2"/>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1a33,50:38bdf8,100:0b1a33&height=3" alt=""/>
 
 ## 🌱 Currently Learning
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-1d4ed8?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-0f172a?style=for-the-badge&logo=python&logoColor=60a5fa"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Modern%20Web-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-1d4ed8?style=for-the-badge&logo=openai&logoColor=white" alt="AI"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-2563eb?style=for-the-badge&logo=python&logoColor=white" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/React-0284c7?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Modern%20Web-0369a1?style=for-the-badge&logo=javascript&logoColor=white" alt="Modern Web"/>
 
 <br/><br/>
 
@@ -156,17 +156,13 @@ replace YOUR_REPO_1 / YOUR_REPO_2 with real repo names, and delete the comment c
 
 Have an idea, project, or collaboration in mind? I'd love to hear about it.
 
-<a href="mailto:semindadewruwan2003@gmail.com">
-<img src="https://img.shields.io/badge/Get%20In%20Touch-2563eb?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/semindafernando">
-<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Get%20In%20Touch-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Get In Touch"/></a>
+<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0284c7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 
 <br/><br/>
 
 <i>"Turning ideas into modern digital experiences."</i>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:0f172a,100:020617&height=120&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0b1a33&height=140&section=footer" alt=""/>
 
 </div>
