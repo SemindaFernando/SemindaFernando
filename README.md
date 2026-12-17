@@ -6,9 +6,9 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/LinkedIn-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.instagram.com/seminda_fernando_"><img src="https://img.shields.io/badge/Instagram-2563eb?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Email-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/seminda_fernando_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/>
 
@@ -68,28 +68,34 @@ const seminda = {
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><b>💬 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark" alt="Languages"/></td>
-</tr>
-<tr>
-<td align="center"><b>🧩 Web & Mobile</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs&theme=dark" alt="Frameworks"/><br/><img src="https://img.shields.io/badge/React%20Native-1d4ed8?style=flat-square&logo=react&logoColor=white" alt="React Native"/> <img src="https://img.shields.io/badge/Expo-0284c7?style=flat-square&logo=expo&logoColor=white" alt="Expo"/></td>
-</tr>
-<tr>
-<td align="center"><b>🗄️ Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql&theme=dark" alt="Databases"/></td>
-</tr>
-<tr>
-<td align="center"><b>🎨 Design</b></td>
-<td><img src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark" alt="Design"/><br/><img src="https://img.shields.io/badge/Lightroom-2563eb?style=flat-square&logo=adobelightroom&logoColor=white" alt="Lightroom"/></td>
-</tr>
-<tr>
-<td align="center"><b>⚙️ Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Tools"/></td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/LANGUAGES-1d4ed8?style=for-the-badge&labelColor=0b1a33" alt="LANGUAGES"/>
+<br/><br/>
+<img height="48" src="https://skillicons.dev/icons?i=html,css,js,java,py,dart&theme=dark&perline=12" alt="html,css,js,java,py,dart"/>
+<br/><br/><br/>
+
+<img src="https://img.shields.io/badge/WEB%20%26%20MOBILE-1d4ed8?style=for-the-badge&labelColor=0b1a33" alt="WEB & MOBILE"/>
+<br/><br/>
+<img height="48" src="https://skillicons.dev/icons?i=react,flutter,nodejs,express,nestjs&theme=dark&perline=12" alt="react,flutter,nodejs,express,nestjs"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/React%20Native-1d4ed8?style=flat-square&logo=react&logoColor=white" alt="React Native"/> <img src="https://img.shields.io/badge/Expo-0284c7?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+<br/><br/><br/>
+
+<img src="https://img.shields.io/badge/DATABASES-1d4ed8?style=for-the-badge&labelColor=0b1a33" alt="DATABASES"/>
+<br/><br/>
+<img height="48" src="https://skillicons.dev/icons?i=firebase,mongodb,mysql&theme=dark&perline=12" alt="firebase,mongodb,mysql"/>
+<br/><br/><br/>
+
+<img src="https://img.shields.io/badge/DESIGN-1d4ed8?style=for-the-badge&labelColor=0b1a33" alt="DESIGN"/>
+<br/><br/>
+<img height="48" src="https://skillicons.dev/icons?i=figma,xd,ps,pr&theme=dark&perline=12" alt="figma,xd,ps,pr"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Lightroom-2563eb?style=flat-square&logo=adobelightroom&logoColor=white" alt="Lightroom"/>
+<br/><br/><br/>
+
+<img src="https://img.shields.io/badge/TOOLS-1d4ed8?style=for-the-badge&labelColor=0b1a33" alt="TOOLS"/>
+<br/><br/>
+<img height="48" src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark&perline=12" alt="git,github,vscode,androidstudio"/>
+<br/><br/><br/>
 
 </div>
 
@@ -156,8 +162,8 @@ replace YOUR_REPO_1 / YOUR_REPO_2 with real repo names, and delete the comment c
 
 Have an idea, project, or collaboration in mind? I'd love to hear about it.
 
-<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Get%20In%20Touch-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Get In Touch"/></a>
-<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0284c7?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="mailto:semindadewruwan2003@gmail.com"><img src="https://img.shields.io/badge/Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Get In Touch"/></a>
+<a href="https://www.linkedin.com/in/semindafernando"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 
 <br/><br/>
 
